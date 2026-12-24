@@ -3,6 +3,14 @@
   <channel>
     <title>PaperSync</title>
     <item>
+      <title>Версия 0.2.34</title>
+      <pubDate>Thu, 24 Dec 2026 12:15:30 GMT</pubDate>
+      <sparkle:version>216</sparkle:version>
+      <sparkle:shortVersionString>0.2.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/dimapaperpaperio/papersync-releases/releases/download/v0.2.34/PaperSync-0.2.34.zip" length="20386694" type="application/octet-stream" sparkle:edSignature="0dBuwQou9OVT7WTnHiwzbhEbWdtpSBhSTDngNQpq/ScGK2qjWshconwqxHC1PYwR5enMDo5563xq6VXQgJAcAQ==" />
+    </item>
+    <item>
       <title>Версия 0.2.33</title>
       <pubDate>Wed, 23 Dec 2026 20:17:54 GMT</pubDate>
       <sparkle:version>214</sparkle:version>
